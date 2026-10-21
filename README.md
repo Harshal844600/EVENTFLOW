@@ -12,9 +12,16 @@
 [![TailwindCSS](https://img.shields.io/badge/TailwindCSS-v4.0-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Razorpay](https://img.shields.io/badge/Razorpay-Payment_Gateway-0C2340?style=for-the-badge&logo=razorpay&logoColor=white)](https://razorpay.com/)
 [![Groq AI](https://img.shields.io/badge/Groq_AI-Llama_3.3-F05A28?style=for-the-badge&logo=fastapi&logoColor=white)](https://groq.com/)
+[![Vercel Deployment](https://img.shields.io/badge/Vercel-Live_Demo-black?style=for-the-badge&logo=vercel&logoColor=white)](https://eventflow-ivory-mu.vercel.app/)
 
 <p align="center">
   A production-grade, AI-accelerated event ticketing and operations ecosystem featuring high-concurrency booking, real-time analytics, instant digital QR passes, and automated promotional copywriting.
+</p>
+
+<p align="center">
+  <a href="https://eventflow-ivory-mu.vercel.app/" target="_blank">
+    <b>🌐 Live Production URL: https://eventflow-ivory-mu.vercel.app/</b>
+  </a>
 </p>
 
 ```
@@ -23,6 +30,7 @@
   └────────────────────────────────────────────────────────────────────────┘
 ```
 
+[🌐 Live Demo](https://eventflow-ivory-mu.vercel.app/) •
 [✨ Key Features](#-key-features) •
 [⚡ 60-Second Quickstart](#-60-second-quickstart) •
 [🏗 Architecture](#-system-architecture) •
@@ -104,7 +112,7 @@ npx prisma db push
 npm run dev
 ```
 
-Visit **[http://localhost:3000](http://localhost:3000)** to explore EventFlow live!
+Visit **[https://eventflow-ivory-mu.vercel.app/](https://eventflow-ivory-mu.vercel.app/)** to explore EventFlow live in production, or test locally at **[http://localhost:3000](http://localhost:3000)**!
 
 ---
 
@@ -311,6 +319,7 @@ Ensure your AWS S3 bucket has the following CORS configuration:
 **Harshal Vidhate**
 - 🐙 GitHub: [@Harshal844600](https://github.com/Harshal844600)
 - 📦 Repository: [EVENTFLOW](https://github.com/Harshal844600/EVENTFLOW)
+- 🌐 Live Demo: [https://eventflow-ivory-mu.vercel.app/](https://eventflow-ivory-mu.vercel.app/)
 
 ---
 
