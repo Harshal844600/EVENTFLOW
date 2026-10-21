@@ -112,7 +112,7 @@ npx prisma db push
 npm run dev
 ```
 
-Visit **[https://eventflow-ivory-mu.vercel.app/](https://eventflow-ivory-mu.vercel.app/)** to explore EventFlow live in production, or test locally at **[http://localhost:3000](http://localhost:3000)**!
+Visit **[https://eventflow-ivory-mu.vercel.app/](https://eventflow-ivory-mu.vercel.app/)** to explore EventFlow live in production!
 
 ---
 
@@ -245,7 +245,7 @@ The project uses [.env.example](file:///d:/PROJECT/eventflow2/.env.example) to e
 ## 🛠 Available Scripts
 
 ```bash
-# Start Turbopack dev server on http://localhost:3000
+# Start Turbopack dev server
 npm run dev
 
 # Run TypeScript compilation check
